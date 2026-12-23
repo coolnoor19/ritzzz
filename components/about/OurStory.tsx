@@ -7,6 +7,7 @@ interface OurStoryProps {
   items: TimelineItem[];
 }
 
+
 export function OurStory({ items }: OurStoryProps) {
   return (
     <section aria-labelledby="story-heading" className="bg-white py-16 sm:py-24">
